@@ -9,3 +9,4 @@
 
 ## Books
 * [How To Measure Anything in Cybersecurity Risk](https://www.howtomeasureanything.com/cybersecurity/)
+* [How To Measure Anything in Cybersecurity Risk | Presentation](https://www.rsaconference.com/writable/presentations/file_upload/grc-w05-how_to_measure_anything_in_cybersecurity_risk.pdf)
